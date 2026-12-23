@@ -29,3 +29,7 @@ Only with a billing alarm in place and a plan to `terraform destroy` afterwards.
 
 ## What this demonstrates
 Infrastructure as code, least-privilege IAM, private-by-default storage, serverless API design, CI that checks formatting and validity of the Terraform on every push.
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). The licence does not cover the flight data, which keeps its source's terms.
